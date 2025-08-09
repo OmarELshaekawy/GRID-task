@@ -1,0 +1,532 @@
+/* <i class="fa-solid fa-flag"></i> 
+*/
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+a {
+    color: #27BFD2;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Arvo", serif;
+    color: #000;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    color: #9FA3A7;
+}
+
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+        "phone phone learn-more learn-more"
+        "keyboard tv tv icloud"
+        "games laptop laptop icloud"
+        "twitter popular old-tv old-tv";
+}
+
+.phone {
+    grid-area: phone;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
+
+.container .phone .phone-cap {
+    width: 50%;
+
+}
+
+.container .phone .phone-cap h3 {
+    padding-block: 20px;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.container .phone .phone-img {
+    width: 50%;
+    padding-top: 100px;
+}
+
+.container .phone .phone-img img {
+    width: 70%;
+    display: block;
+}
+
+
+
+
+
+.learn-more {
+    background-color: #F7F8F9;
+    grid-area: learn-more;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.learn-more h1 {
+    font-size: 48px;
+}
+
+
+
+
+.keyboard {
+    background-color: #F05638;
+    grid-area: keyboard;
+    padding: 50px;
+}
+
+.keyboard .keyboard-img {
+    width: 100%;
+}
+
+.keyboard .keyboard-img img {
+    width: 100%;
+
+}
+
+.keyboard .keyboard-cap {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.keyboard .keyboard-cap h3 {
+    color: #fff;
+}
+
+.keyboard .keyboard-cap a {
+    color: #FFC80A;
+    padding-top: 20px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+.tv {
+    background-color: rgb(255, 255, 255);
+    grid-area: tv;
+    display: flex;
+}
+
+.tv .img-sec {
+    width: 50%;
+    padding-left: 100px;
+    ;
+    padding-top: 50px;
+}
+
+.tv .img-sec .tv-cap {
+    font-weight: 400;
+    font-size: 22px;
+}
+
+.tv .img-sec .tv-cap span {
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.tv .img-sec .tv-img {
+    width: 100%;
+    height: 130px;
+    margin-top: 40px;
+
+}
+
+.tv .img-sec .tv-img img {
+    height: 115%;
+    width: 100%;
+    transform: translateX(-60%);
+
+
+}
+
+.tv .download-sec {
+    width: 50%;
+    padding-top: 60px;
+
+    p {
+        padding-bottom: 20px;
+    }
+
+    a {
+        text-decoration: none;
+    }
+}
+
+
+
+
+
+
+
+
+.icloud {
+    background-color: #8F76BC;
+    grid-area: icloud;
+    padding-left: 50px;
+}
+
+.icloud .icloud-img {
+    position: relative;
+    margin-top: 50px;
+    width: 350px;
+    height: 350px;
+    background-color: #8166B0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.icloud .icloud-img img {
+    width: 60%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.icloud .icloud-img .icloud-icon {
+    position: absolute;
+    top: 5px;
+    left: 40%;
+    color: #FFC80A;
+    border: 0px solid #000000;
+    padding: 5px;
+    border-radius: 25px;
+    font-size: 10px;
+    background-color: #8F76BC;
+}
+
+
+
+.icloud .icloud-img .icloud-span {
+    position: absolute;
+    top: 300px;
+    left: 44%;
+    color: #fff;
+    font-weight: 400;
+}
+
+.icloud .icloud-cap {
+    margin: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.icloud .icloud-cap h2 {
+    font-weight: 700;
+    font-size: 32px;
+    color: #fff;
+}
+
+.icloud .icloud-cap a {
+    text-decoration: none;
+    color: #000;
+    background-color: #FFC80A;
+    border-radius: 25px;
+    margin-top: 20px;
+    padding: 20px;
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+
+.games {
+    grid-area: games;
+}
+
+.games .games-img {
+    width: 100%;
+    margin-top: 60px;
+
+}
+
+.games .games-img img {
+
+    width: 60%;
+    transform: translateX(23%);
+}
+
+.games .games-cap {
+    text-align: center;
+}
+
+.games .games-cap h3 {
+    font-size: 22px;
+    font-weight: 400;
+    padding-bottom: 30px;
+}
+
+.games .games-cap a {
+    text-decoration: none;
+    padding-bottom: 80px;
+    display: inline-block
+}
+
+.laptop {
+    background-color: #93B6B7;
+    grid-area: laptop;
+}
+
+.laptop .bg-layer {
+    background-color: #27BFD2;
+    width: 80%;
+    margin: auto;
+    position: relative;
+}
+
+
+.laptop .bg-layer img {
+    position: absolute;
+    top: 70px;
+    width: 100%;
+}
+
+.laptop .bg-layer .laptop-cap {
+    position: absolute;
+    top: 50px;
+    left: 36%;
+
+
+}
+
+.laptop .bg-layer .laptop-cap h3 {
+    color: #fff;
+    text-align: center;
+    font-size: 22px;
+}
+
+.laptop .bg-layer .laptop-img {
+    position: absolute;
+    top: 70px;
+    left: -8%;
+    width: 100%;
+}
+
+.laptop .bg-layer .best-choice {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    background-color: #FA684F;
+    color: #fff;
+    font-size: 12px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.twitter {
+    background-color: #38D5F4;
+    grid-area: twitter;
+}
+
+.twitter .container {
+    width: 280px;
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+}
+
+.twitter .container .twitter-img {
+    background-color: #35CFED;
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    position: relative;
+    border-radius: 50%;
+    left: 15%;
+}
+
+.twitter .container .twitter-img img {
+    width: 20%;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.twitter .container .twitter-cap {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+
+
+.popular {
+    grid-area: popular;
+}
+
+.popular-cap {
+    text-align: center;
+    color: #fff;
+    padding-top: 30px;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.popular-cap span {
+    background-color: #7BC424;
+    font-size: 12px;
+    padding-inline: 10px;
+    border-radius: 5px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+
+
+
+
+
+.old-tv {
+    background-color: #2C2C2C;
+    grid-area: old-tv;
+    display: flex;
+    align-items: center;
+}
+
+.old-tv .old-tv-img {
+    width: 50%;
+}
+
+.old-tv .old-tv-img img {
+    width: 70%;
+}
+
+.old-tv .old-tv-cap {
+    width: 50%;
+
+}
+
+.old-tv .old-tv-cap h3 {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "phone phone"
+            "learn-more learn-more"
+            "keyboard tv"
+            "icloud icloud"
+            "games laptop"
+            "twitter popular"
+            "old-tv old-tv";
+    }
+
+    .phone,
+    .tv,
+    .icloud,
+    .games,
+    .laptop,
+    .twitter,
+    .popular,
+    .old-tv {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    .tv .img-sec,
+    .tv .download-sec,
+    .old-tv .old-tv-img,
+    .old-tv .old-tv-cap {
+        width: 100%;
+    }
+
+    .tv {
+        flex-direction: column;
+    }
+
+    .old-tv {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "phone"
+            "learn-more"
+            "keyboard"
+            "tv"
+            "icloud"
+            "games"
+            "laptop"
+            "twitter"
+            "popular"
+            "old-tv";
+    }
+
+    .tv,
+    .old-tv {
+        flex-direction: column;
+    }
+
+    .tv .tv-img img {
+        transform: translateX(0);
+    }
+
+    .games .games-img img {
+        width: 100%;
+        transform: none;
+    }
+
+    .laptop .bg-layer {
+        width: 100%;
+    }
+
+    .twitter .container .twitter-img {
+        left: 0;
+    }
+
+    .phone {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-left: 20px;
+    }
+
+    .container .phone .phone-cap,
+    .container .phone .phone-img {
+        width: 100%;
+        padding-top: 20px;
+    }
+}
